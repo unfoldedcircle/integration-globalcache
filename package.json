@@ -6,7 +6,7 @@
   "main": "src/driver.js",
   "scripts": {
     "format": "prettier --write \"./{src,test}/**/*.js\"",
-    "lint": "prettier --check \"./{src,test}/**/*.js\" && eslint . --ext .js",
+    "lint": "prettier --check \"./{src,test}/**/*.js\" && eslint .",
     "test": "ava"
   },
   "type": "module",
@@ -17,18 +17,18 @@
     "url": "git+https://github.com/unfoldedcircle/integration-globalcache.git"
   },
   "dependencies": {
+    "@unfoldedcircle/integration-api": "^0.6.0",
     "debug": "^4.4.3",
     "gc-unified-lib": "git+https://github.com/zehnm/gc-unified-lib.git#v0.1.1",
-    "i18n": "^0.15.4",
-    "@unfoldedcircle/integration-api": "^v0.5.0"
+    "i18n": "^0.15.4"
   },
   "devDependencies": {
-    "ava": "^8.0.1",
-    "eslint": "^8.57.0",
-    "eslint-config-prettier": "10.1.8",
-    "eslint-config-semistandard": "^17.0.0",
-    "eslint-plugin-prettier": "5.5.7",
-    "eslint-plugin-promise": "^6.6.0",
+    "ava": "^8.6.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-prettier": "^5.5.7",
+    "eslint-plugin-promise": "^7.3.0",
+    "neostandard": "^0.14.2",
     "prettier": "^3.9.10"
   },
   "engines": {
