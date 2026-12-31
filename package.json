@@ -7,7 +7,8 @@
   "scripts": {
     "format": "prettier --write \"./{src,test}/**/*.js\"",
     "lint": "prettier --check \"./{src,test}/**/*.js\" && eslint .",
-    "test": "ava"
+    "test": "ava",
+    "licenses": "node tools/licenses.mjs"
   },
   "type": "module",
   "author": "Unfolded Circle ApS",
